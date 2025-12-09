@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Drill Flexbox</title>
+  <link rel="stylesheet" href="./style/style.css" />
+</head>
+
+<body>
+  <header>
+    <h1>Flexbox Poster</h1>
+    <p>Poster interactif type CSS-Tricks</p>
+  </header>
+
+
+  <main class="containerMain">
+
+    
+  <!-- Toggle global -->
+  <section class="toolbar">
+    <label class="toggle">
+      <input id="toggleCode" type="checkbox" checked>
+      <span>Afficher le code</span>
+    </label>
+  </section>
+
+    <section class="poster">
+
+      <!-- CARD 1 : flex-direction -->
+      <article class="card">
+        <h2>flex-direction</h2>
+
+        <form class="controls" data-target="#demo-direction">
+          <label>
+            Direction :
+            <select name="flex-direction">
+              <option value="row">row</option>
+              <option value="row-reverse">row-reverse</option>
+              <option value="column">column</option>
+              <option value="column-reverse">column-reverse</option>
+            </select>
+          </label>
+        </form>
+
+        <div id="demo-direction" class="demo demo--small">
+          <div class="item">1</div>
+          <div class="item">2</div>
+          <div class="item">3</div>
+        </div>
+
+        <pre class="code"><code>.container {
+  display: flex;
+  flex-direction: row;
+}</code></pre>
+      </article>
+
+      <!-- CARD 2 : flex-wrap -->
+      <article class="card">
+        <h2>flex-wrap</h2>
+
+        <form class="controls" data-target="#demo-wrap">
+          <label>
+            Wrap :
+            <select name="flex-wrap">
+              <option value="nowrap">nowrap</option>
+              <option value="wrap">wrap</option>
+              <option value="wrap-reverse">wrap-reverse</option>
+            </select>
+          </label>
+        </form>
+
+        <div id="demo-wrap" class="demo demo--medium">
+          <div class="item">1</div><div class="item">2</div><div class="item">3</div>
+          <div class="item">4</div><div class="item">5</div><div class="item">6</div>
+        </div>
+
+        <pre class="code"><code>.container {
+  display: flex;
+  flex-wrap: nowrap;
+}</code></pre>
+      </article>
+
+      <!-- CARD 3 : justify-content -->
+      <article class="card">
+        <h2>justify-content</h2>
+
+        <form class="controls" data-target="#demo-justify">
+          <label>
+            Justify :
+            <select name="justify-content">
+              <option value="flex-start">flex-start</option>
+              <option value="center">center</option>
+              <option value="flex-end">flex-end</option>
+              <option value="space-between">space-between</option>
+              <option value="space-around">space-around</option>
+              <option value="space-evenly">space-evenly</option>
+            </select>
+          </label>
+        </form>
+
+        <div id="demo-justify" class="demo demo--small">
+          <div class="item">1</div>
+          <div class="item">2</div>
+          <div class="item">3</div>
+        </div>
+
+        <pre class="code"><code>.container {
+  display: flex;
+  justify-content: flex-start;
+}</code></pre>
+      </article>
+
+      <!-- CARD 4 : align-items -->
+      <article class="card">
+        <h2>align-items</h2>
+
+        <form class="controls" data-target="#demo-align-items">
+          <label>
+            Align items :
+            <select name="align-items">
+              <option value="stretch">stretch</option>
+              <option value="flex-start">flex-start</option>
+              <option value="center">center</option>
+              <option value="flex-end">flex-end</option>
+              <option value="baseline">baseline</option>
+            </select>
+          </label>
+        </form>
+
+        <div id="demo-align-items" class="demo demo--tall">
+          <div class="item h1">1</div>
+          <div class="item h2">2</div>
+          <div class="item h3">3</div>
+        </div>
+
+        <pre class="code"><code>.container {
+  display: flex;
+  align-items: stretch;
+}</code></pre>
+      </article>
+
+      <!-- CARD 5 : align-content -->
+      <article class="card">
+        <h2>align-content</h2>
+
+        <form class="controls" data-target="#demo-align-content">
+          <label>
+            Align content :
+            <select name="align-content">
+              <option value="stretch">stretch</option>
+              <option value="flex-start">flex-start</option>
+              <option value="center">center</option>
+              <option value="flex-end">flex-end</option>
+              <option value="space-between">space-between</option>
+              <option value="space-around">space-around</option>
+              <option value="space-evenly">space-evenly</option>
+            </select>
+          </label>
+        </form>
+
+        <div id="demo-align-content" class="demo demo--medium demo--wrap">
+          <div class="item">1</div><div class="item">2</div><div class="item">3</div>
+          <div class="item">4</div><div class="item">5</div><div class="item">6</div>
+        </div>
+
+        <pre class="code"><code>.container {
+  display: flex;
+  flex-wrap: wrap;
+  align-content: stretch;
+}</code></pre>
+      </article>
+
+      <!-- CARD 6 : order -->
+      <article class="card">
+        <h2>order</h2>
+
+        <form class="controls controls--row" data-target="#demo-order">
+          <label>Item 1 <input type="number" name="order-1" value="0"></label>
+          <label>Item 2 <input type="number" name="order-2" value="0"></label>
+          <label>Item 3 <input type="number" name="order-3" value="0"></label>
+        </form>
+
+        <div id="demo-order" class="demo demo--small">
+          <div class="item" data-item="1">1</div>
+          <div class="item" data-item="2">2</div>
+          <div class="item" data-item="3">3</div>
+        </div>
+
+        <pre class="code"><code>.item {
+  order: 0; /* valeur par défaut */
+}</code></pre>
+      </article>
+
+      <!-- CARD 7 : flex (grow/shrink/basis) -->
+      <article class="card">
+        <h2>flex: grow | shrink | basis</h2>
+
+        <form class="controls controls--row" data-target="#demo-flex">
+          <label>grow <input type="number" name="flex-grow" value="0" min="0"></label>
+          <label>shrink <input type="number" name="flex-shrink" value="1" min="0"></label>
+          <label>
+            basis
+            <select name="flex-basis">
+              <option value="auto">auto</option>
+              <option value="0">0</option>
+              <option value="50px">50px</option>
+              <option value="100px">100px</option>
+              <option value="150px">150px</option>
+              <option value="10rem">10rem</option>
+              <option value="25%">25%</option>
+              <option value="50%">50%</option>
+            </select>
+          </label>
+        </form>
+
+        <div id="demo-flex" class="demo demo--small">
+          <div class="item is-focus">A</div>
+          <div class="item">B</div>
+          <div class="item">C</div>
+        </div>
+
+        <pre class="code"><code>.item {
+  flex-grow: 0;
+  flex-shrink: 1;
+  flex-basis: auto;
+  /* équivaut à : flex: 0 1 auto; */
+}</code></pre>
+      </article>
+
+      <!-- CARD 8 : align-self -->
+      <article class="card">
+        <h2>align-self</h2>
+
+        <form class="controls" data-target="#demo-align-self">
+          <label>
+            Align self (sur item 2) :
+            <select name="align-self">
+              <option value="auto">auto</option>
+              <option value="stretch">stretch</option>
+              <option value="flex-start">flex-start</option>
+              <option value="center">center</option>
+              <option value="flex-end">flex-end</option>
+              <option value="baseline">baseline</option>
+            </select>
+          </label>
+        </form>
+
+        <div id="demo-align-self" class="demo demo--tall">
+          <div class="item h3">1</div>
+          <div class="item h1 is-self">2</div>
+          <div class="item h2">3</div>
+        </div>
+
+        <pre class="code"><code>.item:nth-child(2) {
+  align-self: auto;
+}</code></pre>
+      </article>
+
+    </section>
+  </main>
+
+  <script src="./script/script.js"></script>
+</body>
+</html>
