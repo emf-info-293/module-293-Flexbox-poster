@@ -137,9 +137,9 @@ select, input {
 }
 
 /* variations de hauteur pour align-items / align-self */
-.h1 { height: 40px; }
-.h2 { height: 60px; }
-.h3 { height: 90px; }
+.h1 { min-height: 40px; }
+.h2 { min-height: 60px; }
+.h3 { min-height: 90px; }
 
 /* item “ciblé” */
 .is-focus {
