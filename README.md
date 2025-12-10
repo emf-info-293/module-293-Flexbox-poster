@@ -2,4 +2,4 @@
 
 Partez de la photo du poster et testez les propriétés flexbox dynamiquement!
 
-![alt text](<CSS flexbox poster.webp>)
+![alt text](<./img/CSS flexbox poster.webp>)
