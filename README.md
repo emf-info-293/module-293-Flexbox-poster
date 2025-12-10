@@ -1,4 +1,4 @@
-# module-293-Flexbox-poster
+# Flexbox poster
 
 Partez de la photo du poster et testez les propriétés flexbox dynamiquement!
 
